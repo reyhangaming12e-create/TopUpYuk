@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MCServerPro - Pembuatan Server Minecraft</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎮 MCServerPro</h1>
+    <p>Pembuatan Server Minecraft Bedrock & Java Murah & Cepat</p>
+</header>
+
+<section class="paket">
+    <h2>Pilih Paket Server</h2>
+
+    <div class="card">
+        <h3>🔥 Paket 2GB RAM</h3>
+        <p>CPU: 2 Core</p>
+        <p>Support: Bedrock & Java</p>
+        <h4>Rp15.000 / bulan</h4>
+    </div>
+
+    <div class="card">
+        <h3>⚡ Paket 4GB RAM</h3>
+        <p>CPU: 4 Core</p>
+        <p>Support: Bedrock & Java</p>
+        <h4>Rp30.000 / bulan</h4>
+    </div>
+
+    <div class="card">
+        <h3>💎 Paket 8GB RAM</h3>
+        <p>CPU: 6 Core</p>
+        <p>Support: Bedrock & Java</p>
+        <h4>Rp55.000 / bulan</h4>
+    </div>
+</section>
+
+<section class="form">
+    <h2>Form Pemesanan</h2>
+
+    <form onsubmit="kirimWA(); return false;">
+        <input type="text" id="nama" placeholder="Nama Pembeli" required>
+        
+        <select id="versi" required>
+            <option value="">Pilih Versi</option>
+            <option>Bedrock</option>
+            <option>Java</option>
+        </select>
+
+        <select id="paket" required>
+            <option value="">Pilih Paket</option>
+            <option>2GB - Rp15.000</option>
+            <option>4GB - Rp30.000</option>
+            <option>8GB - Rp55.000</option>
+        </select>
+
+        <select id="pembayaran" required>
+            <option value="">Metode Pembayaran</option>
+            <option>Pulsa Telkomsel</option>
+            <option>Pulsa XL</option>
+            <option>Pulsa Indosat</option>
+            <option>Pulsa Tri</option>
+        </select>
+
+        <button type="submit">Pesan Sekarang</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 MCServerPro - Hosting Server Minecraft Terpercaya</p>
+</footer>
+
+<script>
+function kirimWA() {
+    var nama = document.getElementById("nama").value;
+    var versi = document.getElementById("versi").value;
+    var paket = document.getElementById("paket").value;
+    var pembayaran = document.getElementById("pembayaran").value;
+
+    var pesan = "Halo Admin, saya ingin pesan server Minecraft.%0A" +
+                "Nama: " + nama + "%0A" +
+                "Versi: " + versi + "%0A" +
+                "Paket: " + paket + "%0A" +
+                "Pembayaran: " + pembayaran;
+
+    window.open("https://wa.me/628XXXXXXXXXX?text=" + pesan);
+}
+</script>
+
+</body>
+</html>
